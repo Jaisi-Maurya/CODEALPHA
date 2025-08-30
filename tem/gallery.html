@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery with Search & Categories</title>
+  <link rel="stylesheet" href="gallery.css" />
+</head>
+<body>
+  <h1>IMAGE GALLERY</h1>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search images..." />
+    <div class="categories">
+      <button class="category-btn active" data-cat="all">All</button>
+      <button class="category-btn" data-cat="nature">Nature</button>
+      <button class="category-btn" data-cat="people">People</button>
+      <button class="category-btn" data-cat="Animal">animal</button>
+      <button class="category-btn" data-cat="architecture">Architecture</button>
+      <button class="category-btn" data-cat="Food">Food</button>
+    </div>
+  </div>
+
+  <div class="gallery">
+     <!-- Natures picture -->
+    <div class="item" data-cat="nature" data-title="nature">
+      <img src="img/nim1.jpg" alt="nature" />
+      <img src="img/nim2.jpg" alt="chica" />
+      <img src="img/nim3.jpg" alt="nature" />
+      <img src="img/nim4.jpg" alt="nature" />
+    </div>
+
+    <!-- People Images -->
+    <div class="item" data-cat="people" data-title="people">
+      <img src="img/pim1.jpg" alt="people" />
+      <img src="img/pim2.jpg" alt="people" />
+    </div>
+    
+    <!-- Building Images -->
+    <div class="item" data-cat="architecture" data-title="Building">
+      <img src="img/mim1.jpg" alt=" Building">
+      <img src="img/mim2.jpg" alt=" Building" >
+      <img src="img/mim3.jpg" alt=" Building" >
+      <img src="img/mim4.jpg" alt=" Building" >
+      </div>
+    <!-- Animal Images -->
+      <div class="item" data-cat="Animal" data-title="animal">
+        <img src="img/aim1.jpg" alt="annu" />
+       <img src="img/aim2.jpg" alt="annu" />
+       <img src="img/aim3.jpg" alt="annu" />
+       <img src="img/aim4.jpg" alt="annu" />
+       </div>
+       <!-- Food Images -->
+      <div class="item" data-cat="Food" data-title="Food">
+        <img src="img/fim1.jpg" alt="Food" />
+         <img src="img/fim2.jpg" alt="Food" />
+          <img src="img/fim3.jpg" alt="Food" />
+           <img src="img/fim4.jpg" alt="Food" />
+           </div>
+  </div>
+
+  <!-- Optional lightbox preview -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img id="lightboxImg" src="" alt="Preview" />
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
